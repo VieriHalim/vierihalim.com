@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vierihalim.com/sitemap.xml
