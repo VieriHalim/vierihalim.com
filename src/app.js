@@ -16,6 +16,24 @@ function setupClock(){
   document.addEventListener('visibilitychange',update);
 }
 
+// Keep the anchors for direct links and no-JS navigation. In this tab, just scroll.
+let pendingSection=null;
+function visitSection(section){
+  if(location.hash)history.replaceState(history.state,'',location.pathname+location.search);
+  section.tabIndex=-1;
+  section.focus({preventScroll:true});
+  section.scrollIntoView({block:'start',behavior:canMove()?'smooth':'instant'});
+}
+$$('[data-nav]').forEach(link=>link.addEventListener('click',event=>{
+  if(!sameTabClick(event))return;
+  const section=document.getElementById(link.dataset.nav);
+  if(!section)return;
+  event.preventDefault();
+  // The dialog restores focus and unlocks the page when its exit animation ends.
+  if(menu.open)pendingSection=section;
+  else visitSection(section);
+}));
+
 function showMenu(open){
   trigger.setAttribute('aria-expanded',String(open));
   if(open){
@@ -40,6 +58,10 @@ menu.addEventListener('close',()=>{
   menu.classList.remove('shown');
   trigger.setAttribute('aria-expanded','false');
   root.classList.remove('menu-open');
+  if(pendingSection){
+    visitSection(pendingSection);
+    pendingSection=null;
+  }
 });
 menu.addEventListener('click',e=>{
   if(e.target.closest('a'))showMenu(false);
