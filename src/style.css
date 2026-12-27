@@ -23,7 +23,9 @@
   --glass:rgba(255,255,255,.83);--shadow:#1111;
 }
 *{box-sizing:border-box}
-html{background:var(--bg);color:var(--fg);scroll-padding-bottom:calc(var(--bottom) + var(--dock-h) + 22px);scroll-behavior:smooth}
+/* Hide only the page scrollbar. Keep native scrolling and the zoomed document controls. */
+html{background:var(--bg);color:var(--fg);scroll-padding-bottom:calc(var(--bottom) + var(--dock-h) + 22px);scroll-behavior:smooth;scrollbar-width:none}
+html::-webkit-scrollbar{display:none;width:0}
 body{margin:0;font:1.0625rem/1.58 var(--sans);font-synthesis:none;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a,button{color:inherit;font:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 button,summary{cursor:pointer}
@@ -153,7 +155,7 @@ h1#name{font:400 clamp(8.7rem,min(15.45vw,23svh),17.2rem)/.81 var(--display);let
 .theme:hover svg{transform:rotate(35deg)}
 [data-theme=dark] .moon,[data-theme=light] .sun{display:none}
 .menu-toggle{display:none}
-.menu-open{overflow:hidden;scrollbar-gutter:stable}
+.menu-open{overflow:hidden}
 .menu{color:var(--fg);border-radius:34px;margin:auto auto var(--bottom);width:min(490px,94vw);padding:20px 24px 24px;max-height:calc(100dvh - 50px);overscroll-behavior:contain}
 .menu{opacity:0;transform:translateY(16px);transition:opacity .22s ease,transform .22s ease}
 .menu.shown{opacity:1;transform:none;transition:opacity .26s ease,transform .37s var(--ease)}

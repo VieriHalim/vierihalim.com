@@ -1,8 +1,8 @@
 # vierihalim.com
 
-Portofolio resmi [Vieri Halim](https://vierihalim.com/) · Versi 34 · 26 Desember 2026
+Portofolio resmi [Vieri Halim](https://vierihalim.com/) · Versi 35 · 27 Desember 2026
 
-Situs statis ini mendukung bahasa Inggris, Mandarin, dan Indonesia, tema terang dan gelap, lima brand di bagian Ekosistem, serta 42 halaman sertifikat. Di ponsel, nama, logo, dan garis progres brand aktif bergeser ke tengah setiap lima detik.
+Salinan kode sumber dan aset publik sesuai versi yang telah diterbitkan.
 
 ## Memulihkan situs dari ZIP
 
