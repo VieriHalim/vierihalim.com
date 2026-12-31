@@ -79,6 +79,13 @@ try{
   await verifyRotation(css);
   const panels=[...home.matchAll(/<article id="([^"]+)" class="work">([\s\S]*?)<\/article>/g)];
   assert.equal(panels.length,5);
+  const expectedWebsites={
+    laporkeras:'https://comingsoon.com/',
+    wealthbyvieri:'https://wealthbyvieri.netlify.app/',
+    aksapura:'https://aksapura.xyz/',
+    halimcapital:'https://comingsoon.com/',
+    doisejenak:'https://doisejenak.netlify.app/'
+  };
   for(const [i,brand] of brands.entries()){
     const [,name,html]=panels[i];
     assert.equal(name,brand.slug);
@@ -92,7 +99,7 @@ try{
     const handle=name==='halimcapital'?'halimcapital.id':name;
     const links=[...html.matchAll(/<a class="visit" href="([^"]+)" target="_blank" rel="noopener noreferrer">/g)];
     assert.deepEqual(links.map(m=>m[1]),[
-      name==='aksapura'?'https://aksapura.xyz/':'https://comingsoon.com/',
+      expectedWebsites[name],
       'https://www.instagram.com/'+handle+'/'
     ]);
     const asset='assets/ecosystem/'+name+'.svg';

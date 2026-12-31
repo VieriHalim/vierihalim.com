@@ -11,7 +11,7 @@ export const brands = [
   },
   {
     name: 'WealthByVieri', slug: 'wealthbyvieri', since: '2026-07', legacy: 'work-2', linkFounder: true,
-    website: comingSoon, instagram: 'wealthbyvieri', logo: 'wealthbyvieri.svg',
+    website: 'https://wealthbyvieri.netlify.app/', instagram: 'wealthbyvieri', logo: 'wealthbyvieri.svg',
     en: ['Financial education & trading', 'founded WealthByVieri in Indonesia as a financial education platform and trading community focused on foreign exchange (forex) and cryptocurrencies.'],
     zh: ['金融教育与交易社群', '在印度尼西亚创办了 WealthByVieri。这一金融教育平台与交易社群专注于外汇和加密货币市场。'],
     id: ['Edukasi keuangan dan trading', 'mendirikan WealthByVieri sebagai platform edukasi keuangan dan komunitas trading di Indonesia yang berfokus pada valuta asing (forex) dan aset kripto.']
@@ -32,7 +32,7 @@ export const brands = [
   },
   {
     name: 'DoiSejenak', slug: 'doisejenak', since: '2026-12',
-    website: comingSoon, instagram: 'doisejenak', logo: 'doisejenak.svg',
+    website: 'https://doisejenak.netlify.app/', instagram: 'doisejenak', logo: 'doisejenak.svg',
     en: ['Platonic companionship', 'DoiSejenak is an Indonesian platform that helps people find platonic companions for casual dates, social events and everyday activities.'],
     zh: ['纯友谊陪伴', 'DoiSejenak 是印度尼西亚的交友陪伴平台，帮助人们找到以纯友谊为前提的伙伴，一起轻松赴约、参加社交活动或分享日常生活。'],
     id: ['Pertemanan platonis', 'DoiSejenak membantu orang di Indonesia menemukan teman untuk kencan santai, menghadiri acara sosial, atau menjalani kegiatan sehari-hari bersama tanpa ekspektasi romantis.']
